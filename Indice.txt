@@ -5,4 +5,7 @@ Capitulo 2:
 Flujo de trabajo básico
 
 Capitulo 3:
+Géstion de ramas
+
+Capitulo 4:
 Repositorios remotos
